@@ -1,4 +1,3 @@
-# Lab 01 | Environment Setup
 ## Virtual Firewall and Windows 10 Configuration
 
 ![image](https://user-images.githubusercontent.com/70721251/92341902-30eb3f80-f08d-11ea-9f8b-c659012d233f.png)
