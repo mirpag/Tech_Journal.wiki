@@ -14,24 +14,33 @@
 
 ### PfSense Firewall
 The PfSense firewall will provide routing services between a Local Area Network and Wide Area Network in the VSphere environment.
+
 The first network adapter is assigned to WAN and the second is assigned to the LAN-yourname network. This essentially “cables” the firewall VM’s network adapters.
+![image](https://user-images.githubusercontent.com/70721251/92342540-25991380-f08f-11ea-9423-235b425a7871.png)
 
 ### PfSense Configuration
 WAN network adapter will match the em0 MAC address.
+
 LAN will match the em1 MAC address/Network adapter.
+
 If this is not the case, the cabling has been done wrong.
 
-
+![image](https://user-images.githubusercontent.com/70721251/92342563-32b60280-f08f-11ea-822f-5f0ecb6da274.png)
+![image](https://user-images.githubusercontent.com/70721251/92342573-3a75a700-f08f-11ea-832e-f8ab7a0dff4d.png)
 
 ### Creating a super user admin account
 Open account system settings → lusrmgr.msc
+
 Add a new user (note, added -loc)
+
 Add the user to the local administrator’s group → Double click on user → Go to Member of tab
-	In Select Groups, enter the location with Administrators
 
+In Select Groups, enter the location with Administrators
 
- Check to see if the changes worked
-
+![image](https://user-images.githubusercontent.com/70721251/92342593-495c5980-f08f-11ea-9aa4-2893012ce10e.png)
+ 
+### Check to see if the changes worked
+![image](https://user-images.githubusercontent.com/70721251/92342614-55e0b200-f08f-11ea-8a3e-56b88ae225f9.png)
 
 ### Network Configuration
 Open Network and Internet Settings → Change adapter options → Right click on Ethernet0
