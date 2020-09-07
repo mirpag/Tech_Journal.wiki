@@ -16,6 +16,7 @@
 The PfSense firewall will provide routing services between a Local Area Network and Wide Area Network in the VSphere environment.
 
 The first network adapter is assigned to WAN and the second is assigned to the LAN-yourname network. This essentially “cables” the firewall VM’s network adapters.
+
 ![image](https://user-images.githubusercontent.com/70721251/92342540-25991380-f08f-11ea-9423-235b425a7871.png)
 
 ### PfSense Configuration
@@ -44,8 +45,10 @@ In Select Groups, enter the location with Administrators
 
 ### Network Configuration
 Open Network and Internet Settings → Change adapter options → Right click on Ethernet0
+
 Open Properties → Go to IPv4 Settings → Configure using desired IP address, subnet mask, and default gateway
 
+![image](https://user-images.githubusercontent.com/70721251/92342873-31d1a080-f090-11ea-876b-31ac9af82d14.png)
 
 ### Check to see if the firewall is set up properly
 Select 8 in the fw01 options to get to the shell. Execute the command: ping -c champlain.edu
@@ -64,8 +67,12 @@ Select 8 in the fw01 options to get to the shell. Execute the command: ping -c c
 ## Difficulties
 ### Changing the Hostname of the computer
 The Hostname of the computer is just the PC name. Just change the name of your computer. How it’s done:
+
 Go to Settings → System → About
+
 Scroll down to Device Specifications, and click “Rename this PC”
+
+![image](https://user-images.githubusercontent.com/70721251/92342883-3b5b0880-f090-11ea-9cf4-ebcab6fd3a78.png)
 
 Then, rename your PC
 
@@ -82,7 +89,9 @@ Make sure you are on the correct user before changing the permissions. Make sure
 
 ## **References**
 [https://docs.microsoft.com/en-us/windows-server/networking/technologies/dhcp/dhcp-top](https://docs.microsoft.com/en-us/windows-server/networking/technologies/dhcp/dhcp-top)
+
 [https://www.cloudflare.com/learning/dns/what-is-dns/](https://www.cloudflare.com/learning/dns/what-is-dns/)
 [https://netbeez.net/blog/rfc1918/](https://netbeez.net/blog/rfc1918/)
+
 [https://help.it.ox.ac.uk/network/rfc1918/index](https://help.it.ox.ac.uk/network/rfc1918/index)
 
