@@ -1,3 +1,5 @@
 * [Home](https://github.com/mirpag/Tech_Journal/wiki)
     * [NET-150-01](https://github.com/mirpag/Tech_Journal/wiki/NET-150-01)
     * [SYS-255-02](https://github.com/mirpag/Tech_Journal/wiki/SYS-255-02)
+    * [SEC-260-01](https://github.com/mirpag/Tech_Journal/wiki/SEC-260-01)
+    * [NET-215-01](https://github.com/mirpag/Tech_Journal/wiki/NET-215-01)
