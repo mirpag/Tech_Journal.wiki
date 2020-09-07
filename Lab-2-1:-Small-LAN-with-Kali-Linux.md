@@ -20,9 +20,9 @@
 
 1. Enter
 
-   -Address: 192.168.100.x (x is the workstation #)
+   - Address: 192.168.100.x (x is the workstation #)
 
-   -Netmask: 255.255.255.0
+   - Netmask: 255.255.255.0
 
 1. Click apply
 
@@ -32,7 +32,7 @@
 
 1. Open terminal window
 
-   -**ifconfig** - See if inet has the new IP address you entered
+   - **ifconfig** - See if inet has the new IP address you entered
 
 ### Change IP address back to Champlain’s IP address
 1. Click networking icon (one showing two cables joined together)
