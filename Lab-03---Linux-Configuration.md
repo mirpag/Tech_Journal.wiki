@@ -26,6 +26,8 @@ Check to see if this worked by running “ifconfig.”
 
 Run “ssh rubeus@dhcp01-rubeus” and login with the password to gain remote access
 
+![image](https://user-images.githubusercontent.com/70721251/93293259-95a54900-f7b5-11ea-9a9f-cebd648a2acc.png)
+
 ## Getting around with sudo
 “When you login via SSH or locally, you land in the logged-in users home directory (~).  The pwd command shows you this.”
 
@@ -51,6 +53,7 @@ Run “ssh rubeus@dhcp01-rubeus” and login with the password to gain remote ac
 
 **whoami** - Will show what user you are logged in as.
 
+![image](https://user-images.githubusercontent.com/70721251/93293277-9f2eb100-f7b5-11ea-9dd4-99f52c26ed6e.png)
 
 ## History
 **history | head -n 10** - Provides the first 10 commands recorded in your history file
@@ -60,6 +63,8 @@ Run “ssh rubeus@dhcp01-rubeus” and login with the password to gain remote ac
 **ls .bash_history** - Lists .bash _ history file.
 
 **cat .bash_history** - View .bash_history file. Bash history recalls previous commands the user has used. 
+
+![image](https://user-images.githubusercontent.com/70721251/93293294-a786ec00-f7b5-11ea-8aac-02eda6662a7d.png)
 
 ## Additional Commands
 **rmdir** - Remove directory. Allows you to delete specific directories from your system.
