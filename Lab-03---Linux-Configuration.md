@@ -84,7 +84,7 @@ Run “ssh rubeus@dhcp01-rubeus” and login with the password to gain remote ac
 ## Difficulties
 When adding an A and PTR record, make sure the IP address is correct. When attempting to access the dhcp01 account through ssh, there will be an error if it is not set correctly. To ensure that the connection to the system itself is good, run “ssh (ipaddress)”. If that connection can be made, go back to the ad01 system and update the A and PTR records. 
 
-##References
+## References
 [https://www.ubuntupit.com/best-linux-commands-to-run-in-the-terminal/](https://www.ubuntupit.com/best-linux-commands-to-run-in-the-terminal/)
 
 [https://opensource.com/article/17/7/20-sysadmin-commands](https://opensource.com/article/17/7/20-sysadmin-commands)
