@@ -4,13 +4,13 @@
 1. Check to see if there is an ip address assigned using ifconfig.
 1. Run “nmtui” and open the gui
 1. Open ens192
-1. Arrow down to IPv4 Configuration, go to the <Automatic> setting, hit enter and change to <Manual>
-1. Arrow over right to the <Show> Option. Hit enter
+1. Arrow down to IPv4 Configuration, go to the Automatic setting, hit enter and change to Manual
+1. Arrow over right to the Show Option. Hit enter
 1. Add the address with the subnet mask, along with the gateway, dns servers, and domain.
 1. Make sure Automatically connect is selected
 1. Select <Ok>
 1. Hit <Back>
-1. Set system hostname, hit <OK> and quit.
+1. Set system hostname, hit OK and quit.
 
 Check to see if this worked by running “ifconfig.”
 1. Run “systemctl restart network’
