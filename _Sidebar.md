@@ -4,5 +4,6 @@
         * [Lab 01](https://github.com/mirpag/Tech_Journal/wiki/Lab-01--Environment-Setup)
         * [Lab 02](https://github.com/mirpag/Tech_Journal/wiki/Lab-02--Server-2019,-ADDS,-and-DNS)
         * [Lab 03](https://github.com/mirpag/Tech_Journal/wiki/Lab-03---Linux-Configuration)
+        * [Lab 04](https://github.com/mirpag/Tech_Journal/wiki/Lab-04---DHCP)
     * [SEC-260-01](https://github.com/mirpag/Tech_Journal/wiki/SEC-260-01)
     * [NET-215-01](https://github.com/mirpag/Tech_Journal/wiki/NET-215-01)
