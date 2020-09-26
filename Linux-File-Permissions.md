@@ -22,6 +22,8 @@ Make sure you add a password for the user: passwd alice
 
 **Change group permissions for a file:** chmod -v 600 alicefile.txt
 
+**Change ownership of a file:** chown alice alicefile.txt
+
 ### Permissions
 **read**:      r    100    4
 
