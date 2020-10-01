@@ -1,3 +1,18 @@
+## Overall Plan:
+1. Configure Firewall on fw01
+1. Configure the network on wks01
+1. Make configuration changes to the ado1 system desktop through Server 2019
+1. Add the forward and reverse lookup zones for ad01 and fw01
+1. Create a named users on ad01, and add one of them to the admin group 
+1. Join wks01 to yourname.local
+1. Configure the networking on dhcp01
+1. Access dhcp01 remotely through PuTTY on ad01
+1. Configure DHCP services
+1. Configure the firewall to allow incoming DHCP requests
+1. Ensure wks01 can connect to the DHCP server
+1. Create an Organizational Unit, and additional OU's/users/groups in that 
+1. Create a Group, User, or Computer policy
+
 ## Virtual Firewall and Windows 10 Configuration
 
 ![image](https://user-images.githubusercontent.com/70721251/92341902-30eb3f80-f08d-11ea-9f8b-c659012d233f.png)
