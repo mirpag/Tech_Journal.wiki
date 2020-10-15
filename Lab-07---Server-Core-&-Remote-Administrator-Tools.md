@@ -69,17 +69,17 @@ To check to see if Bob can read/write (he should not be able to), run the follow
 
 ![image](https://user-images.githubusercontent.com/70721251/96154838-3e41e800-0edd-11eb-9f2b-fbd059569c27.png)
 
-    1. Common Tab Settings
-        1. Select “Run in logged on users’s security context
-        1. Select Item-level Targeting
-        1. Click the Targeting Button
+1. Common Tab Settings
+    1. Select “Run in logged on users’s security context
+    1. Select Item-level Targeting
+    1. Click the Targeting Button
 
 ![image](https://user-images.githubusercontent.com/70721251/96154879-47cb5000-0edd-11eb-8bc0-9ef1ee5895a4.png)
 
-        1. Select New Item
-        1. Select Organization Unit then select the OU you want to target
-        1. Click OK, Click OK again to close the new drive properties
-    1. This completes the GPO settings
+1. Select New Item
+1. Select Organization Unit then select the OU you want to target
+1. Click OK, Click OK again to close the new drive properties
+1. This completes the GPO settings
 
 ## References
 [https://activedirectorypro.com/map-network-drives-with-group-policy/](https://activedirectorypro.com/map-network-drives-with-group-policy/)
