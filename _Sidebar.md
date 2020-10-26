@@ -6,5 +6,12 @@
         * [Lab 03](https://github.com/mirpag/Tech_Journal/wiki/Lab-03---Linux-Configuration)
         * [Lab 04](https://github.com/mirpag/Tech_Journal/wiki/Lab-04---DHCP)
         * [Lab 05](https://github.com/mirpag/Tech_Journal/wiki/Lab-05:-ADDS-and-Group-Policy)
+        * [Assessment 1](https://github.com/mirpag/Tech_Journal/wiki/Assessment-1)
+        * [Lab 07](https://github.com/mirpag/Tech_Journal/wiki/Lab-07---Server-Core-&-Remote-Administrator-Tools)
+        * [Lab 08](https://github.com/mirpag/Tech_Journal/wiki/Lab-08:-Apache-Lab)
+            * [Linux Domain Join](https://github.com/mirpag/Tech_Journal/wiki/Linux-Domain-Join)
+            * [Configuring a Windows DHCP Server](https://github.com/mirpag/Tech_Journal/wiki/Configuring-a-Windows-DHCP-Server)
+
+
     * [SEC-260-01](https://github.com/mirpag/Tech_Journal/wiki/SEC-260-01)
     * [NET-215-01](https://github.com/mirpag/Tech_Journal/wiki/NET-215-01)
