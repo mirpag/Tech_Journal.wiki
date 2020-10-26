@@ -1,4 +1,4 @@
-# Linux Domain Join
+# Joining a Linux Machine to Your Domain
 
 ## Install realmd
 
