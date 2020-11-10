@@ -5,6 +5,8 @@
         * [Lab 02](https://github.com/mirpag/Tech_Journal/wiki/Lab-02--Server-2019,-ADDS,-and-DNS)
         * [Lab 03](https://github.com/mirpag/Tech_Journal/wiki/Lab-03---Linux-Configuration)
         * [Lab 04](https://github.com/mirpag/Tech_Journal/wiki/Lab-04---DHCP)
+            * [Securing SSH](https://github.com/mirpag/Tech_Journal/wiki/Securing-SSH)
+            * [Linux File Permissions](https://github.com/mirpag/Tech_Journal/wiki/Linux-File-Permissions)
         * [Lab 05](https://github.com/mirpag/Tech_Journal/wiki/Lab-05:-ADDS-and-Group-Policy)
         * [Assessment 1](https://github.com/mirpag/Tech_Journal/wiki/Assessment-1)
         * [Lab 07](https://github.com/mirpag/Tech_Journal/wiki/Lab-07---Server-Core-&-Remote-Administrator-Tools)
