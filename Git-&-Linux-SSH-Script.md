@@ -20,5 +20,12 @@
 
 ## Part 2 - Hardening SSH
 
+### Creating an RSA Keypair
+This will create an RSA Keypair on web01, with no passphrase is required.  Copy the PUBLIC key to the local repo, see the last two lines.
 
+![image](https://user-images.githubusercontent.com/70721251/110728051-572f9a80-81ea-11eb-9fc3-e14e55fd869a.png)
 
+## Difficulties, Troubles, etc.
+1. When writing your script, parameters are brought in with $1, $2, $3 etc.
+1. Don't forget the #!/bin/bash at the beginning of your script. It just won't work.
+1. authorized_keys is a file, not a directory.
