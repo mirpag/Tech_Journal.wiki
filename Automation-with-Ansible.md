@@ -1,5 +1,3 @@
-# Automation with Ansible
-
 ![image](https://user-images.githubusercontent.com/70721251/111571391-1650fc00-877d-11eb-9df0-9e7bf7147f35.png)
 
 **New Machines:**
