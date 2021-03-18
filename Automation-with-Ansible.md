@@ -48,7 +48,7 @@ Execute the Playbook:
 ![image](https://user-images.githubusercontent.com/70721251/111570816-f967f900-877b-11eb-86c4-54c39e6da929.png)
 
 ## Files and Playbooks Used in the Lab
-The `inventory.txt`, `ansible.cfg`, `tomcat.yml`, `webmin.yml`, and `windows_software.yml` files can be found [here](https://github.com/mirpag/Tech_Journal/commit/503c86a5b7efab787b94d2cae291df7be509c7e9).
+The `inventory.txt`, `ansible.cfg`, `tomcat.yml`, `webmin.yml`, and `windows_software.yml` files can be found [here](https://github.com/mirpag/Tech_Journal/tree/master/Ansible).
 
 ## Difficulties, Troubles, Etc.
 1. When creating an RSA key pair, make sure you specify the correct user. It will not work otherwise. 
