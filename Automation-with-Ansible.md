@@ -12,7 +12,7 @@ Execute the Playbook:
 > ansible-playbook -i inventory.txt roles/webmin.yml
 
 ## Prepare Linux and Windows Hosts for Automation
-
+1. Ensure that 
 ## Files and Playbooks Used in the Lab
 The `inventory.txt`, `ansible.cfg`, `tomcat.yml`, `webmin.yml`, and `windows_software.yml` files can be found [here](https://github.com/mirpag/Tech_Journal/commit/503c86a5b7efab787b94d2cae291df7be509c7e9).
 
