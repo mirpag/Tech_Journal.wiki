@@ -25,19 +25,10 @@ You can specify instances, etc with tags:
 ![image](https://user-images.githubusercontent.com/70721251/114802966-9bbfd000-9d6c-11eb-8b7b-bfdd59515c24.png)
 
 ## References
-https://www.manageengine.com/products/ad-manager/powershell/create-new-adorganizationalunit-using-powershell.html#:~:text=Steps%20to%20create%20a%20new,Execute%20the%20script%20in%20PowerShell.
-
-https://adamtheautomator.com/get-eventlog/#:~:text=The%20Get%2DEventLog%20cmdlet%20is,events%20in%20that%20event%20log.
-
-https://www.codetwo.com/kb/redirecting-users-to-specific-ou/
-
-https://docs.microsoft.com/en-us/powershell/module/activedirectory/remove-adorganizationalunit?view=windowsserver2019-ps
-
-https://social.technet.microsoft.com/Forums/ie/en-US/c3cd81e0-62ae-49ef-877a-a4d593a3c5ca/removeadorganizationalunit-access-is-denied?forum=winserverDS
-
-https://www.itprotoday.com/windows-78/delete-protected-ou-using-powershell
-
-https://petri.com/creating-active-directory-ous-powershell
-
-
-
+1. https://www.manageengine.com/products/ad-manager/powershell/create-new-adorganizationalunit-using-powershell.html#:~:text=Steps%20to%20create%20a%20new,Execute%20the%20script%20in%20PowerShell.
+1. https://adamtheautomator.com/get-eventlog/#:~:text=The%20Get%2DEventLog%20cmdlet%20is,events%20in%20that%20event%20log.
+1. https://www.codetwo.com/kb/redirecting-users-to-specific-ou/
+1. https://docs.microsoft.com/en-us/powershell/module/activedirectory/remove-adorganizationalunit?view=windowsserver2019-ps
+1. https://social.technet.microsoft.com/Forums/ie/en-US/c3cd81e0-62ae-49ef-877a-a4d593a3c5ca/removeadorganizationalunit-access-is-denied?forum=winserverDS
+1. https://www.itprotoday.com/windows-78/delete-protected-ou-using-powershell
+1. https://petri.com/creating-active-directory-ous-powershell
